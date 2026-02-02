@@ -1,0 +1,7 @@
+{
+  "name": "Khoji.com",
+  "description": "A high-performance location tracking dashboard featuring real-time AI spatial insights, movement analytics, and smart venue recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
